@@ -283,7 +283,7 @@ a.row:hover img{transform:scale(1.06)}
 const R=[
  ['Квартири','Простір для щоденного життя: зберігання, світло, приватні й спільні зони.','OK 988TL','ok-988tl','projects/ok-988tl.html'],
  ['Будинки','Зв\'язок з ділянкою і терасою, логіка поверхів і сходів.','План будинку','plan-house',''],
- ['Офіси','Сценарії роботи команди, переговорні, тиша і концентрація.','OCR 1196V','ocr-1196v','projects/oc-1236h.html'],
+ ['Офіси','Сценарії роботи команди, переговорні, тиша і концентрація.','OC 1236H','ocr-1196v','projects/oc-1236h.html'],
  ['Кафе','Потоки гостей і персоналу, атмосфера, яку хочеться повторити.','HAY KIT CAFE','hay-kit-cafe','projects/hay-kit-cafe.html']
 ];
 document.getElementById('rows').innerHTML=R.map(([t,d,n,img,u])=>{const tag=u?'a':'div';return `<${tag} class="row"${u?` href="${u}"`:''}><div><h3>${t}</h3><small>${n}</small></div><p>${d}</p><img src="img/${img}.jpg" alt="${n}" width="907" height="907" loading="lazy"></${tag}>`}).join('');
