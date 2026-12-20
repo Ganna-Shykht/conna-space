@@ -69,9 +69,16 @@
 .mood{margin:28px 0 0;cursor:zoom-in}
 .mood img{width:100%;height:auto;border-radius:2px;display:block}
 .mood figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
-.lb{position:fixed;inset:0;background:#1E1D1Bf2;display:none;align-items:center;justify-content:center;z-index:100;padding:20px;cursor:zoom-out}
+.lb{position:fixed;inset:0;background:#1E1D1Bf2;display:none;align-items:center;justify-content:center;z-index:100;padding:20px 20px 44px;cursor:zoom-out}
 .lb.on{display:flex}
-.lb img{max-width:100%;max-height:100%;background:#fff;border-radius:2px}
+.lb img{max-width:calc(100% - 120px);max-height:100%;background:#fff;border-radius:2px;cursor:default;user-select:none}
+.lb button{position:absolute;background:none;border:0;color:#fff;cursor:pointer;opacity:.75;transition:opacity .2s;padding:0;display:flex;align-items:center;justify-content:center}
+.lb button:hover{opacity:1}
+.lb .pv,.lb .nx{top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%;background:#ffffff1f}
+.lb .pv{left:14px}.lb .nx{right:14px}
+.lb .x{top:14px;right:14px;width:44px;height:44px;font-size:30px;line-height:1}
+.lb .cnt{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;opacity:.7;font-size:14px;letter-spacing:.08em;pointer-events:none}
+@media(max-width:700px){.lb{padding:56px 0}.lb img{max-width:100%}.lb .pv,.lb .nx{top:auto;bottom:6px;transform:none;width:48px;height:48px}.lb .cnt{bottom:22px}}
 </style>
 <section class="page-hero pj-hero" id="top">
   <div class="wrap">
@@ -129,12 +136,21 @@
     <div class="back" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:40px"><a class="btn line" href="../projects.html">← Усі проєкти</a><a class="btn" href="#contact">Обговорити свій проєкт</a></div>
   </div>
 </section>
-<div class="lb" id="lb"><img alt=""></div>
+<div class="lb" id="lb"><button class="pv" aria-label="Попереднє фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4l-8 8 8 8"/></svg></button><img alt=""><button class="nx" aria-label="Наступне фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4l8 8-8 8"/></svg></button><button class="x" aria-label="Закрити">×</button><div class="cnt"></div></div>
 <script>
-{const lb=document.getElementById('lb'),im=lb.querySelector('img');
-document.querySelectorAll('[data-full]').forEach(e=>e.addEventListener('click',()=>{im.src=e.dataset.full;im.alt=e.querySelector('img')?.alt||'';lb.classList.add('on')}));
-lb.addEventListener('click',()=>lb.classList.remove('on'));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});}
+{const lb=document.getElementById('lb'),im=lb.querySelector('img'),cnt=lb.querySelector('.cnt');
+const seen=new Set(),items=[...document.querySelectorAll('[data-full]')].filter(e=>!seen.has(e.dataset.full)&&seen.add(e.dataset.full));
+let k=0;
+const show=i=>{k=(i+items.length)%items.length;const e=items[k];im.src=e.dataset.full;im.alt=e.querySelector('img')?.alt||'';cnt.textContent=(k+1)+' / '+items.length};
+const close=()=>lb.classList.remove('on');
+document.querySelectorAll('[data-full]').forEach(e=>e.addEventListener('click',()=>{show(items.findIndex(x=>x.dataset.full===e.dataset.full));lb.classList.add('on')}));
+lb.querySelector('.pv').addEventListener('click',ev=>{ev.stopPropagation();show(k-1)});
+lb.querySelector('.nx').addEventListener('click',ev=>{ev.stopPropagation();show(k+1)});
+im.addEventListener('click',ev=>{ev.stopPropagation();show(k+1)});
+lb.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1)});
+let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(k+(d<0?1:-1));x0=null});}
 </script>
 <section id="contact">
   <div class="wrap g">
