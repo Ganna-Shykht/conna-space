@@ -86,19 +86,19 @@
 #approach .top p{margin:0;font-size:18px}
 .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(230px,auto) minmax(230px,auto) auto;gap:14px}
 .bento>div{padding:26px;border-radius:2px;display:flex;flex-direction:column;justify-content:space-between;background:#fff}
-.bento h3{font-size:22px;font-weight:400;margin-bottom:10px}
-.bento p{font-size:15px;margin:0}
-.bento .n{font-size:18px;font-weight:500;color:var(--acc)}
+.bento h3{font-size:27px;font-weight:400;margin-bottom:10px}
+.bento p{font-size:17px;line-height:1.5;margin:0}
+.bento .n{font-size:22px;font-weight:500;color:var(--acc)}
 .bento .img{padding:0;overflow:hidden;background:var(--stone)}
 .bento .img img{width:100%;height:100%;object-fit:cover}
 .bento .big{grid-row:span 2;grid-column:span 2}
 .bento .full{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;gap:40px;padding:34px}
-.bento .full>div{max-width:760px}
+.bento .full>div{max-width:760px}.bento .full .n{font-size:clamp(24px,2.4vw,30px);font-weight:400}
 .bento .wide{grid-column:span 2}
 .bento .t-stone{background:var(--stone)}
 .bento .t-bronze{background:var(--bronze);color:#fff}.bento .t-bronze p,.bento .t-bronze .n{color:#F6F1E8}
 .bento .t-dark{background:var(--dark);color:#EDEBE6}.bento .t-dark p{color:#B3AEA6}.bento .t-dark .n{color:#C9B48F}
-.bento .t-dark h3{font-size:32px;font-weight:300}
+.bento .t-dark h3{font-size:clamp(30px,3.4vw,42px);font-weight:300}
 @media(max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:minmax(220px,auto)}.bento .full{flex-direction:column;align-items:flex-start;gap:26px}}
 @media(max-width:700px){#approach .top{grid-template-columns:1fr}}
 @media(max-width:520px){.bento{grid-template-columns:1fr;grid-auto-rows:auto}.bento .big,.bento .full{grid-column:auto;grid-row:auto}.bento .img{aspect-ratio:4/3}.bento>div{gap:26px}}
@@ -292,7 +292,7 @@ document.getElementById('rows').innerHTML=R.map(([t,d,n,img,u])=>{const tag=u?'a
 <section id="contact">
   <div class="wrap g">
     <div><span class="k">Контакти</span><h2>Розкажіть про свій простір</h2><p>Напишіть або подзвоніть. Я відповідаю особисто, найшвидше в Telegram.</p></div>
-    <div class="ways"><a class="btn" href="https://t.me/gannashykht">Telegram @gannashykht</a><a class="btn line" href="https://www.instagram.com/conna.space">Instagram @conna.space</a><a class="btn line" href="tel:+380674589925">+380 67 458 99 25</a></div>
+    <div class="ways"><a class="btn" href="https://t.me/gannashykht">Telegram @gannashykht</a><a class="btn line" href="https://www.instagram.com/conna.space">Instagram @conna.space</a><a class="btn line" href="viber://chat?number=%2B380674589925">Viber</a><a class="btn line" href="https://wa.me/380674589925">WhatsApp</a><a class="btn line" href="mailto:connasupervision@gmail.com">connasupervision@gmail.com</a><a class="btn line" href="tel:+380674589925">+380 67 458 99 25</a></div>
   </div>
   <footer><div class="wrap"><span>© 2026 CONNA.SPACE · ФОП Шихт Ганна Валеріївна</span><span><a href="https://t.me/conna_supervision_bot">CONNA SUPERVISION™</a> · <a href="#top">Нагору ↑</a></span></div></footer>
 </section>
