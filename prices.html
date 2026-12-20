@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Послуги і ціни — CONNA.SPACE</title>
+<meta name="claude:search" content="Сторінка послуг і цін дизайнерки інтер'єру: картки консультації, планування, дизайн-проєкту, авторського супроводу, комплектації і ведення проєкту з вартістю. Прайс у вигляді карток різного тону.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">CONNA<b>.SPACE</b></a>
+    <nav class="main"><a href="index.html#what">Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html" aria-current=page>Ціни</a></nav>
+    <a class="btn" href="#contact">Обговорити проєкт</a>
+    <details class="mnav"><summary aria-label="Меню"><span></span></summary><nav><a href="index.html#what">Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html" aria-current=page>Ціни</a></nav></details>
+  </div>
+</header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;align-items:stretch}
+.pc{background:#fff;border:1px solid var(--line);border-radius:2px;padding:30px 28px;display:flex;flex-direction:column}
+.pc h3{font-size:28px;font-weight:400}
+.pc .who{font-size:15px;margin:14px 0 22px}
+.pc h4{font-size:13px;font-weight:500;color:var(--acc);margin:6px 0 4px;letter-spacing:.02em}
+.pc .dots{margin-bottom:18px}
+.pc .dots.no li::before{background:none;border:1px solid var(--ink2);width:7px;height:1px;border-radius:0;top:21px}
+.pc .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pc .meta span{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--paper);color:var(--ink2)}
+.pc .note{font-size:14px;font-style:italic}
+.pc .price{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);font-size:clamp(30px,3vw,38px);letter-spacing:-.02em;font-weight:400}
+.pc .price small{font-size:16px;color:var(--ink2);letter-spacing:0}
+.pc.stone{background:var(--stone);border-color:var(--stone)}.pc.stone .meta span{background:#fff}
+.pc.stone .dots li,.pc.stone .price{border-color:#1E1D1B26}
+.pc.dark{background:var(--dark);border-color:var(--dark);color:#EDEBE6}.pc.dark p{color:#B3AEA6}.pc.dark h4{color:var(--sand)}
+.pc.dark .dots li{border-color:#ffffff1f;color:#B3AEA6}.pc.dark .dots li::before{background:var(--sand)}
+.pc.dark .price{border-color:#ffffff26}.pc.dark .price small{color:#B3AEA6}
+.tip{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:16px;background:var(--paper);padding:24px 28px;border-radius:2px}
+.tip b{font-weight:500;font-size:28px;color:var(--acc)}
+.tip p{margin:0;color:var(--ink);max-width:none}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.cards{grid-template-columns:1fr}.tip{grid-template-columns:1fr}}
+.sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sys .wm{font-size:clamp(34px,4vw,52px);line-height:1;letter-spacing:-.01em}
+.sys .wm small{display:block;font-size:13px;letter-spacing:.32em;margin-top:10px;font-weight:500}
+@media(max-width:860px){.sys{grid-template-columns:1fr}}
+</style>
+<section class="page-hero" id="top">
+  <div class="wrap">
+    <span class="k">Ціни</span>
+    <h1>Я працюю прозоро і <em>завжди обговорюю бюджет на старті</em></h1>
+    <p class="lead">Нижче — орієнтовна вартість моїх послуг, щоб ви могли зрозуміти формат і обсяг роботи. Кожен проєкт індивідуальний, тому фінальна вартість залежить від задачі, площі та складу робіт.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="k">Вартість і склад послуг</span>
+    <h2>Проєктування</h2>
+    <div class="cards"><article class="pc ">
+  <h3>Консультація</h3>
+  <p class="who">Коли потрібно зрозуміти напрямок, розкласти хаос і прийняти рішення.</p>
+  <h4>Що входить</h4><ul class="dots"><li>аналіз планування або об'єкта</li><li>рекомендації щодо функціоналу і логіки простору</li><li>відповіді на конкретні питання</li></ul>
+  <div class="meta"><span>1–1,5 години</span><span>онлайн або офлайн</span></div>
+  
+  <div class="price">від 50 у.о.</div>
+</article><article class="pc stone">
+  <h3>Планувальне рішення</h3>
+  <p class="who">Коли важливо знайти ідеальне планування без повного дизайн-проєкту.</p>
+  <h4>Що входить</h4><ul class="dots"><li>аналіз приміщення</li><li>розробка оптимального планування</li><li>опрацювання сценаріїв життя</li><li>1–2 варіанти з коригуваннями</li></ul>
+  
+  
+  <div class="price">від 5 у.о. <small>/ м²</small></div>
+</article><article class="pc dark">
+  <h3>Повний дизайн-проєкт</h3>
+  <p class="who">Коли потрібен комплексний, продуманий і реалізовуваний проєкт.</p>
+  <h4>Що входить</h4><ul class="dots"><li>планування і сценарії життя</li><li>концепція інтер'єру</li><li>робочі креслення в Revit</li><li>технічні рішення і вузли</li></ul>
+  
+  <p class="note">Супровід під час реалізації — окрема опція, вона оплачується окремо.</p>
+  <div class="price">від 30 у.о. <small>/ м²</small></div>
+</article></div>
+  </div>
+</section>
+
+<section style="background:var(--paper)">
+  <div class="wrap">
+    <span class="k">Рівень участі в проєкті</span>
+    <h2>Ви обираєте, наскільки я включаюсь у реалізацію</h2>
+    <p style="margin-top:16px">Від контролю за відповідністю проєкту до повного супроводу ремонту.</p>
+    <div class="cards"><article class="pc ">
+  <h3>Авторський супровід</h3>
+  <p class="who">Контроль реалізації відповідно до проєкту: я стежу, щоб усі рішення були виконані правильно і відповідали затвердженому проєкту.</p>
+  <h4>Що входить</h4><ul class="dots"><li>виїзди на об'єкт (узгоджена кількість)</li><li>перевірка відповідності проєкту</li><li>відповіді на питання підрядників у межах проєкту</li><li>коригування рішень за потреби</li></ul>
+  
+  <p class="note">Або помісячно, якщо терміни реалізації перевищують узгоджений період.</p>
+  <h4>Що не входить</h4><ul class="dots no"><li>підбір і закупівля матеріалів</li><li>комунікація з постачальниками</li><li>контроль оплат і доставок</li><li>організація процесу ремонту</li></ul>
+  <div class="price">від 15 у.о. <small>/ м²</small></div>
+</article><article class="pc stone">
+  <h3>Комплектація</h3>
+  <p class="who">Коли потрібна допомога з підбором і закупівлею матеріалів. Я підбираю всі необхідні позиції і готую їх до закупівлі.</p>
+  <h4>Що входить</h4><ul class="dots"><li>підбір матеріалів і позицій</li><li>запити комерційних пропозицій</li><li>узгодження з вами</li><li>перевірка рахунків перед оплатою</li></ul>
+  
+  <p class="note">Але не менше ніж 500 $.</p>
+  <div class="price">5% <small>від бюджету закупівель</small></div>
+</article><article class="pc dark">
+  <h3>Ведення проєкту</h3>
+  <p class="who">Коли ви хочете передати весь процес під контроль. Я координую всіх учасників і контролюю реалізацію.</p>
+  <h4>Що входить</h4><ul class="dots"><li>комунікація з усіма підрядниками</li><li>постановка задач і контроль строків</li><li>збір і перевірка рахунків</li><li>контроль оплат і поставок</li><li>координація всього процесу</li><li>робота через CONNA SUPERVISION™</li></ul>
+  
+  
+  <div class="price">від 250 у.о. <small>/ місяць</small></div>
+</article></div>
+    <div class="tip" style="background:#fff"><b>Порада</b><p>Більшість клієнтів обирають комплектацію разом з авторським супроводом: так вдається уникнути помилок у закупівлях і пришвидшити реалізацію.</p></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap sys">
+    <div>
+      <span class="k">Як я веду реалізацію</span>
+      <div class="wm">CONNA<sup style="font-size:12px;vertical-align:top">™</sup><small>SUPERVISION</small></div>
+      <p style="margin-top:22px">Реалізацію я веду у власній системі управління проєктом. Ви бачите все в Telegram, без пошуку по переписках.</p>
+    </div>
+    <ul class="dots">
+      <li>фіксую всі матеріали і рішення</li>
+      <li>контролюю статуси, оплати і поставки</li>
+      <li>уникаю помилок і втрат</li>
+      <li>тримаю весь проєкт в одному місці</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <p class="quote">Я не працюю за принципом «зробити красиво за будь-яку ціну». <em>Мій підхід — комфорт, логіка і передбачуваний результат.</em></p>
+    <div>
+      <p>Тому вартість формується не з кількості картинок, а з глибини опрацювання проєкту і відповідальності за рішення.</p>
+      <p>Якщо вам близький мій підхід, буду рада познайомитись і обговорити ваш проєкт.</p>
+      <div class="acts" style="margin-top:10px"><a class="btn" href="#contact">Обговорити проєкт</a><a class="btn line" href="process.html">Як я працюю</a></div>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap g">
+    <div><span class="k">Контакти</span><h2>Розкажіть про свій простір</h2><p>Напишіть або подзвоніть. Я відповідаю особисто, найшвидше в Telegram.</p></div>
+    <div class="ways"><a class="btn" href="https://t.me/gannashykht">Telegram @gannashykht</a><a class="btn line" href="tel:+380674589925">+380 67 458 99 25</a></div>
+  </div>
+  <footer><div class="wrap"><span>© 2026 CONNA.SPACE · ФОП Шихт Ганна Валеріївна</span><span><a href="https://t.me/conna_supervision_bot">CONNA SUPERVISION™</a> · <a href="#top">Нагору ↑</a></span></div></footer>
+</section>
+</body>
+</html>

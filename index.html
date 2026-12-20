@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONNA.SPACE — архітектура інтер'єрів, Ганна Шихт</title>
+<meta name="claude:search" content="Головна сторінка сайту студії дизайну інтер'єру: рендер вітальні, маніфест, принципи роботи, етапи, типи об'єктів з аксонометріями, реалізоване кафе, авторські речі, про авторку і контакти. Портфоліо архітекторки в спокійній кам'яній гамі.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">CONNA<b>.SPACE</b></a>
+    <nav class="main"><a href="index.html#what">Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html">Ціни</a></nav>
+    <a class="btn" href="#contact">Обговорити проєкт</a>
+    <details class="mnav"><summary aria-label="Меню"><span></span></summary><nav><a href="index.html#what">Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html">Ціни</a></nav></details>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--paper);padding:clamp(36px,5vw,64px) 0 0}
+.hero .g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(40px,4.8vw,66px);font-weight:300}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{font-size:18px;margin:26px 0 32px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.frame{position:relative}
+.frame>img{width:100%;aspect-ratio:2200/1800;object-fit:cover;border-radius:2px}
+.note{position:absolute;left:clamp(-60px,-4vw,-20px);bottom:clamp(-40px,-3vw,-24px);display:flex;gap:14px;align-items:center;background:var(--bg);padding:12px 18px 12px 12px;border-radius:2px;box-shadow:0 18px 40px -20px #0004;max-width:320px}
+.note img{width:76px;height:76px;object-fit:cover;flex:none}
+.note span{font-size:13px;line-height:1.4;color:var(--ink2)}
+.note b{display:block;font-weight:500;color:var(--ink);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(64px,7vw,96px);border-top:1px solid var(--line)}
+.facts div{padding:22px 20px 26px 0;font-size:14px;color:var(--ink2)}
+.facts div+div{padding-left:20px;border-left:1px solid var(--line)}
+.facts b{display:block;font-weight:400;font-size:22px;color:var(--ink);letter-spacing:-.01em;margin-bottom:2px}
+@media(max-width:860px){.hero .g{grid-template-columns:1fr}.note{left:12px}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="g">
+      <div>
+        <span class="k">Ганна Шихт · архітекторка і дизайнерка інтер'єру</span>
+        <h1>Проєктую інтер'єри, <em>в яких хочеться жити</em></h1>
+        <p>Простір, у якому зручно жити, працювати і бути собою. Я працюю з ним як із системою: від планування і сценаріїв руху до світла та креслень, за якими реально будують.</p>
+        <div class="acts"><a class="btn" href="#process">Як я працюю</a><a class="btn line" href="prices.html">Послуги і ціни</a></div>
+      </div>
+      <div class="frame">
+        <img src="img/render-main.jpg" alt="Вітальня з графічним панно і круглим столиком, візуалізація" width="1600" height="1309">
+      </div>
+    </div>
+    <div class="facts">
+      <div><b>з 2012</b>у дизайні інтер'єру</div>
+      <div><b>КНУБА</b>архітектурна освіта</div>
+      <div><b>Житло і комерція</b>квартири, будинки, офіси, кафе</div>
+      <div><b>CONNA SUPERVISION™</b>власний сервіс нагляду</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.man .g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:end}
+.man blockquote{margin:0;font-size:clamp(32px,4.4vw,60px);line-height:1.12;font-weight:300;letter-spacing:-.02em}
+.man blockquote span{color:var(--acc)}
+.man .side{border-left:1px solid var(--line);padding-left:28px}
+.man .side p{font-size:17px}
+.man .sig{font-size:15px;color:var(--ink)}
+.man .sig b{font-weight:500}
+@media(max-width:800px){.man .g{grid-template-columns:1fr}}
+</style>
+<section class="man">
+  <div class="wrap g">
+    <blockquote>Я не створюю декорації. <span>Я проєктую середовище.</span></blockquote>
+    <div class="side">
+      <p>Таке, що підтримує життя, спрощує побут і дає відчуття спокою, а не вимагає постійної уваги до себе.</p>
+      <div class="sig"><b>Ганна Шихт</b> · архітекторка інтер'єрів</div>
+    </div>
+  </div>
+</section>
+
+<style>
+#approach{background:var(--paper)}
+#approach .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end;margin-bottom:44px}
+#approach .top p{margin:0;font-size:18px}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(230px,auto) minmax(230px,auto) auto;gap:14px}
+.bento>div{padding:26px;border-radius:2px;display:flex;flex-direction:column;justify-content:space-between;background:#fff}
+.bento h3{font-size:22px;font-weight:400;margin-bottom:10px}
+.bento p{font-size:15px;margin:0}
+.bento .n{font-size:18px;font-weight:500;color:var(--acc)}
+.bento .img{padding:0;overflow:hidden;background:var(--stone)}
+.bento .img img{width:100%;height:100%;object-fit:cover}
+.bento .big{grid-row:span 2;grid-column:span 2}
+.bento .full{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;gap:40px;padding:34px}
+.bento .full>div{max-width:760px}
+.bento .wide{grid-column:span 2}
+.bento .t-stone{background:var(--stone)}
+.bento .t-bronze{background:var(--bronze);color:#fff}.bento .t-bronze p,.bento .t-bronze .n{color:#F6F1E8}
+.bento .t-dark{background:var(--dark);color:#EDEBE6}.bento .t-dark p{color:#B3AEA6}.bento .t-dark .n{color:#C9B48F}
+.bento .t-dark h3{font-size:32px;font-weight:300}
+@media(max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:minmax(220px,auto)}.bento .full{flex-direction:column;align-items:flex-start;gap:26px}}
+@media(max-width:700px){#approach .top{grid-template-columns:1fr}}
+@media(max-width:520px){.bento{grid-template-columns:1fr;grid-auto-rows:auto}.bento .big,.bento .full{grid-column:auto;grid-row:auto}.bento .img{aspect-ratio:4/3}.bento>div{gap:26px}}
+</style>
+<section id="approach">
+  <div class="wrap">
+    <div class="top">
+      <div><span class="k">Мій підхід</span><h2>Інтер'єр — це структура, а не картинка</h2></div>
+      <p>Кожне рішення має причину і впливає на звичайний день: як людина входить у дім, рухається ним і живе в ньому.</p>
+    </div>
+    <div class="bento">
+      <div class="img big"><img src="img/cafe-entry.jpg" alt="Вхідна зона кафе з консоллю і круглими дзеркалами" width="959" height="1100" loading="lazy"></div>
+      <div class="t-stone"><span class="n">Пропорції</span><div><h3>Розміри, з якими спокійно</h3><p>Висоти, відстані й пропорції, що відчуваються природно.</p></div></div>
+      <div class="t-bronze"><span class="n">Сценарії руху</span><div><h3>Без зайвих кроків</h3><p>Логіка зв'язків між приміщеннями під ваш ритм дня.</p></div></div>
+      <div class="img"><img src="img/plan-garden.jpg" alt="План будинку з терасою" width="854" height="907" loading="lazy"></div>
+      <div><span class="n">Світло</span><div><h3>Під кожну зону</h3><p>Природне і штучне світло, продумане разом із плануванням.</p></div></div>
+      <div class="t-dark full"><span class="n">Тихий інтер'єр</span><div><h3>Без випадкових елементів</h3><p>Зрозумілий у користуванні, не перевантажений декором. Простір має давати відчуття стабільності.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#process{background:var(--dark);color:#EDEBE6}
+#process p{color:#B3AEA6}
+#process .k{color:#C9B48F}
+#process .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:30px;align-items:center}
+#process .head img{width:100%;max-width:520px;justify-self:end}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:6px;border-top:1px solid #ffffff2e}
+.steps div{position:relative;padding-top:34px}
+.steps div::before{content:"";position:absolute;top:0;left:0;width:13px;height:13px;border-radius:50%;background:var(--dark);border:1px solid #C9B48F}
+.steps div:last-child::before{background:#C9B48F}
+.steps h3{font-size:20px;font-weight:500;margin-bottom:10px}
+.steps p{font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}#process .head{grid-template-columns:1fr}#process .head img{justify-self:start;max-width:280px}}
+@media(max-width:520px){.steps{grid-template-columns:1fr;gap:6px}.steps::before{left:6px;right:auto;bottom:0;border-top:0;border-left:1px solid #ffffff2e}.steps div{padding:0 0 18px 34px}}
+</style>
+<section id="process">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="k">Як я працюю з проєктом</span><h2>Починаю не зі стилю і не з референсів, а з вашого способу життя</h2></div>
+      <img src="img/axon-3d.jpg" alt="3D-аксонометрія квартири з радіусним фасадом" width="1600" height="1261" loading="lazy">
+    </div>
+    <div class="steps">
+      <div><h3>Дослідження</h3><p>Аналізую планування, сценарії руху, ритм дня, світло і точки напруги. Розбираюся, як живете ви або як працює ваша команда.</p></div>
+      <div><h3>Рішення</h3><p>Формую рішення, що мають сенс саме для цього простору. Моє завдання не додати форму, а прибрати зайве.</p></div>
+      <div><h3>Креслення</h3><p>Готую креслення: світло, електрика, оздоблення, меблі. Будівельники працюють за ними без здогадок.</p></div>
+      <div><h3>Авторський нагляд</h3><p>Супроводжую ремонт до кінця в CONNA SUPERVISION™: ви бачите, що замовлено і на якому етапі об'єкт.</p></div>
+    </div>
+    <div class="more"><a class="btn line" href="process.html" style="color:#EDEBE6;box-shadow:inset 0 0 0 1px #ffffff40">Детальніше про етапи →</a></div>
+  </div>
+</section>
+
+<style>
+#what{background:var(--paper)}
+.rows{margin-top:36px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) 120px;gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:.25s}
+.row h3{font-size:clamp(26px,3vw,40px);font-weight:300}
+.row p{margin:0;font-size:15px}
+.row small{display:block;font-size:12px;color:var(--acc);margin-top:6px;letter-spacing:.04em}
+.row img{width:120px;height:120px;object-fit:cover;background:#DDDCD7;border-radius:2px;transition:.3s}
+a.row:hover{padding-left:12px}
+a.row:hover img{transform:scale(1.06)}
+.more{display:flex;justify-content:flex-end;margin-top:26px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr) 84px;gap:6px 16px}.row p{grid-column:1}.row img{grid-row:1/3;grid-column:2;width:84px;height:84px}}
+</style>
+<section id="what">
+  <div class="wrap">
+    <span class="k">Що я проєктую</span>
+    <h2>Житлові та комерційні простори</h2>
+    <div class="rows" id="rows"></div>
+    <div class="more"><a class="btn line" href="https://www.conna.space/проекти">Усі проєкти →</a></div>
+  </div>
+</section>
+
+<style>
+#cafe .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end;margin-bottom:40px}
+#cafe .top p{margin:0}
+.mos{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(2,minmax(0,1fr));gap:14px}
+.mos img{width:100%;height:100%;object-fit:cover;border-radius:2px;aspect-ratio:4/5}
+.mos .big{grid-row:span 2;aspect-ratio:auto}
+.mos .cap{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-size:14px;color:var(--ink2)}
+@media(max-width:760px){#cafe .top{grid-template-columns:1fr}.mos{grid-template-columns:1fr 1fr}.mos .big{grid-row:auto;grid-column:1/-1;aspect-ratio:4/5}}
+</style>
+<section id="cafe">
+  <div class="wrap">
+    <div class="top">
+      <div><span class="k">Реалізований об'єкт</span><h2>HAY KIT CAFE</h2></div>
+      <p>Від аксонометрії до живого простору: теракотова стеля, світло паперових ліхтарів, ніші біля вікон і санвузол з фактурною стіною. Фото з об'єкта після завершення робіт.</p>
+    </div>
+    <div class="mos">
+      <img class="big" src="img/cafe-night.jpg" alt="Вітрина кафе ввечері" width="860" height="1862" loading="lazy" style="object-position:50% 45%">
+      <img src="img/cafe-mirror.jpg" alt="Санвузол з фактурною стіною і дзеркалом з підсвіткою" width="860" height="1861" loading="lazy" style="object-position:50% 45%">
+      <img src="img/cafe-facade.jpg" alt="Вхід у кафе з теракотовим порталом" width="860" height="1862" loading="lazy" style="object-position:50% 35%">
+      <img src="img/cafe-table.jpg" alt="Круглий столик під конусною лампою" width="860" height="1862" loading="lazy" style="object-position:50% 55%">
+      <img src="img/cafe-lanterns.jpg" alt="Низька зона з паперовими ліхтарями" width="860" height="1862" loading="lazy" style="object-position:50% 45%">
+    </div>
+    <div class="more"><a class="btn line" href="projects/hay-kit-cafe.html">Дивитися проєкт →</a></div>
+  </div>
+</section>
+
+<style>
+#objects{background:var(--stone)}
+#objects .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.075fr);gap:14px;width:100%;max-width:560px;justify-self:center}
+.col img{width:100%;border-radius:2px}
+.col>.l{position:relative}
+.col>.l img{position:absolute;inset:0;height:100%;object-fit:cover}
+.col .r{display:grid;gap:14px}
+.col .r img{aspect-ratio:1;object-fit:cover}
+#objects .btn{margin-top:14px}
+@media(max-width:860px){#objects .g{grid-template-columns:1fr}}
+</style>
+<section id="objects">
+  <div class="wrap g">
+    <div class="col">
+      <div class="l"><img src="img/nightstand.jpg" alt="Приліжкова тумба з гравійованим орнаментом" width="422" height="907" loading="lazy"></div>
+      <div class="r">
+        <img src="img/table-2.jpg" alt="Журнальний столик з авторським орнаментом, візуалізація" width="1100" height="1100" loading="lazy">
+        <img src="img/bedding.jpg" alt="Постільна білизна з авторською вишивкою" width="920" height="906" loading="lazy">
+      </div>
+    </div>
+    <div>
+      <span class="k">Авторські об'єкти</span>
+      <h2>Речі, створені для конкретного простору</h2>
+      <p style="margin-top:24px">Коли готові рішення не підходять простору або не вирішують задачу, я проєктую власні: меблі, столики, текстиль, деталі.</p>
+      <p>Вони зручні щодня і узгоджені з архітектурою інтер'єру, тож простір і предмети в ньому працюють як одна система.</p>
+      <a class="btn line" href="objects.html">Дивитися авторські об'єкти →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--paper)}
+#about .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3.4vw,48px);align-items:stretch}
+#about .ph{position:relative;min-height:420px;border-radius:2px;overflow:hidden}
+#about .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 38%}
+#about .txt{display:flex;flex-direction:column}
+#about .txt .chips{margin-top:auto;padding-top:18px}
+#about h2{margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{font-size:13px;padding:7px 13px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:999px;color:var(--ink2)}
+.sup{background:var(--dark);color:#EDEBE6;padding:30px;border-radius:2px;display:flex;flex-direction:column}
+.sup .wm{font-size:30px;font-weight:400;line-height:1;letter-spacing:-.01em}
+.sup .wm small{display:block;font-size:12px;letter-spacing:.32em;margin-top:8px;font-weight:500}
+.sup .wm sup{font-size:11px;letter-spacing:0;vertical-align:top;margin-left:2px}
+.sup p{color:#B3AEA6;font-size:15px}
+.sup h3{font-size:15px;font-weight:500;margin:14px 0 4px;padding-top:14px;border-top:1px solid #ffffff22}
+.sup .btn{align-self:flex-start}
+.sup .btn{background:#EDEBE6;color:#1E1D1B;margin-top:14px}
+.sup .btn:hover{background:#C9B48F}
+.sup .tm{font-size:12px;color:#8E8981;margin-top:auto;padding-top:18px}
+.sup .aud{display:grid;gap:0}
+.sup .aud p{margin:0}
+@media(max-width:1000px){#about .g{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.sup{grid-column:1/-1}}
+@media(max-width:640px){#about .g{grid-template-columns:1fr}#about .ph{min-height:0;aspect-ratio:4/5}}
+</style>
+<section id="about">
+  <div class="wrap g">
+    <div class="ph"><img src="img/ganna.jpg" alt="Ганна Шихт" width="1000" height="1500" loading="lazy"></div>
+    <div class="txt">
+      <span class="k">Про мене</span>
+      <h2>Ганна Шихт</h2>
+      <p>Я архітекторка і дизайнерка інтер'єру, працюю в професії з 2012 року. Закінчила архітектурний факультет КНУБА.</p>
+      <p>З самого початку мене цікавило не тільки те, як виглядає простір, а й те, як він працює: логіка, структура, зв'язки між рішеннями. Я завжди прагнула впорядкувати роботу навіть там, де спершу здається повний хаос.</p>
+      <div class="chips"><span>КНУБА, архітектурний факультет</span><span>КБТ, диплом з відзнакою</span></div>
+      <a class="btn line" href="about.html" style="margin-top:18px;align-self:flex-start">Більше про мене →</a>
+    </div>
+    <div class="sup" id="supervision">
+      <div class="wm">CONNA<sup>™</sup><small>SUPERVISION</small></div>
+      <p style="margin-top:18px">Мій сервіс авторського нагляду в Telegram: матеріали, етапи, графік і зауваження в одному місці.</p>
+      <div class="aud"><h3>Для замовників</h3><p>Ви бачите, що закуплено і як просуваються роботи.</p>
+      <h3>Для дизайнерів і архітекторів</h3><p>Підписка з готовими шаблонами. 30 днів безкоштовно.</p></div>
+      <a class="btn" href="https://t.me/conna_supervision_bot">Відкрити бота →</a>
+      <div class="tm">CONNA SUPERVISION™ — торговельна марка в процесі реєстрації</div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const R=[
+ ['Квартири','Простір для щоденного життя: зберігання, світло, приватні й спільні зони.','OK 988TL','ok-988tl','https://www.conna.space/проекти/ok-988tl'],
+ ['Будинки','Зв\'язок з ділянкою і терасою, логіка поверхів і сходів.','План будинку','plan-house',''],
+ ['Офіси','Сценарії роботи команди, переговорні, тиша і концентрація.','OCR 1196V','ocr-1196v','https://www.conna.space/проекти/ocr-1196v'],
+ ['Кафе','Потоки гостей і персоналу, атмосфера, яку хочеться повторити.','HAY KIT CAFE','hay-kit-cafe','projects/hay-kit-cafe.html']
+];
+document.getElementById('rows').innerHTML=R.map(([t,d,n,img,u])=>{const tag=u?'a':'div';return `<${tag} class="row"${u?` href="${u}"`:''}><div><h3>${t}</h3><small>${n}</small></div><p>${d}</p><img src="img/${img}.jpg" alt="${n}" width="907" height="907" loading="lazy"></${tag}>`}).join('');
+}
+</script>
+<section id="contact">
+  <div class="wrap g">
+    <div><span class="k">Контакти</span><h2>Розкажіть про свій простір</h2><p>Напишіть або подзвоніть. Я відповідаю особисто, найшвидше в Telegram.</p></div>
+    <div class="ways"><a class="btn" href="https://t.me/gannashykht">Telegram @gannashykht</a><a class="btn line" href="tel:+380674589925">+380 67 458 99 25</a></div>
+  </div>
+  <footer><div class="wrap"><span>© 2026 CONNA.SPACE · ФОП Шихт Ганна Валеріївна</span><span><a href="https://t.me/conna_supervision_bot">CONNA SUPERVISION™</a> · <a href="#top">Нагору ↑</a></span></div></footer>
+</section>
+</body>
+</html>
