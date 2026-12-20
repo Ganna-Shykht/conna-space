@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проєкти — CONNA.SPACE</title>
+<meta name="claude:search" content="Портфоліо проєктів дизайну інтер'єру: квартири в Києві, офіс і кафе з планами та 3D-аксонометріями.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">CONNA<b>.SPACE</b></a>
+    <nav class="main"><a href="projects.html" aria-current=page>Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html">Ціни</a></nav>
+    <a class="btn" href="#contact">Обговорити проєкт</a>
+    <details class="mnav"><summary aria-label="Меню"><span></span></summary><nav><a href="projects.html" aria-current=page>Проєкти</a><a href="process.html">Як я працюю</a><a href="objects.html">Авторські об'єкти</a><a href="about.html">Про мене</a><a href="prices.html">Ціни</a></nav></details>
+  </div>
+</header>
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.flt button{font:inherit;font-size:15px;padding:10px 18px;border-radius:999px;border:0;background:#fff;color:var(--ink2);cursor:pointer}
+.flt button.on{background:var(--ink);color:var(--bg)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.pgrid a{text-decoration:none;display:block}
+.pgrid .ph{background:#fff;border-radius:2px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden}
+.pgrid .ph img{max-width:100%;max-height:100%;width:auto;height:auto;transition:.4s}
+.pgrid a:hover .ph img{transform:scale(1.04)}
+.pgrid h3{font-size:clamp(22px,2vw,27px);margin-top:16px}
+.pgrid p{margin:6px 0 0;font-size:15px}
+.pgrid a.hide{display:none}
+@media(max-width:960px){.pgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="page-hero" id="top">
+  <div class="wrap">
+    <span class="k">Проєкти</span>
+    <h1>Житлові та комерційні простори</h1>
+    <p class="lead">Квартири, офіс і кафе: від обмірного плану до аксонометрії кожного приміщення. Відкрийте проєкт, щоб побачити планування і рішення по зонах.</p>
+    <div class="flt" role="group" aria-label="Фільтр проєктів"><button class="on" data-f="all">Усі</button><button data-f="home">Житло</button><button data-f="com">Комерція</button></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="pgrid"><a href="projects/ok-988tl.html" data-k="home"><div class="ph"><img src="img/p/ok-988tl/card.jpg" alt="OK 988TL — аксонометрія" loading="lazy"></div><h3>OK 988TL</h3><p>Квартира · ЖК «Окленд», Київ · 98,8 м²</p></a><a href="projects/oc-1236h.html" data-k="com"><div class="ph"><img src="img/p/oc-1236h/card.jpg" alt="OC 1236H — аксонометрія" loading="lazy"></div><h3>OC 1236H</h3><p>Офіс · ЖК «Cristal», Київ · 123,6 м²</p></a><a href="projects/va-557t.html" data-k="home"><div class="ph"><img src="img/p/va-557t/card.jpg" alt="VA 557T — аксонометрія" loading="lazy"></div><h3>VA 557T</h3><p>Квартира · ЖК на Вавілових, Київ · 55,7 м²</p></a><a href="projects/hay-kit-cafe.html" data-k="com"><div class="ph"><img src="img/hkc/02.jpg" alt="HAY KIT CAFE — аксонометрія" loading="lazy"></div><h3>HAY KIT CAFE</h3><p>Кафе · Київ · 170 м²</p></a><a href="projects/ok-431sv.html" data-k="home"><div class="ph"><img src="img/p/ok-431sv/card.jpg" alt="OK 431SV — аксонометрія" loading="lazy"></div><h3>OK 431SV</h3><p>Квартира · ЖК «Окленд», Київ · 43,27 м²</p></a><a href="projects/gr-648y.html" data-k="home"><div class="ph"><img src="img/p/gr-648y/card.jpg" alt="GR 648Y — аксонометрія" loading="lazy"></div><h3>GR 648Y</h3><p>Квартира · ЖК GREAT, Київ · 64,8 м²</p></a><a href="projects/sp-339an.html" data-k="home"><div class="ph"><img src="img/p/sp-339an/card.jpg" alt="SP 339AN — аксонометрія" loading="lazy"></div><h3>SP 339AN</h3><p>Квартира · ЖК «СвітлоПарк», Київ · 35,8 м²</p></a><a href="projects/ch-546d.html" data-k="home"><div class="ph"><img src="img/p/ch-546d/card.jpg" alt="CH 546D — аксонометрія" loading="lazy"></div><h3>CH 546D</h3><p>Квартира · ЖК City Hub, Київ · 54,6 м²</p></a><a href="projects/r-758to.html" data-k="home"><div class="ph"><img src="img/p/r-758to/card.jpg" alt="R 758TO — аксонометрія" loading="lazy"></div><h3>R 758TO</h3><p>Квартира · ЖК «Республіка», Київ · 75,8 м²</p></a><a href="projects/r-425yn.html" data-k="home"><div class="ph"><img src="img/p/r-425yn/card.jpg" alt="R 425YN — аксонометрія" loading="lazy"></div><h3>R 425YN</h3><p>Квартира · ЖК «Республіка», Київ · 42,6 м²</p></a><a href="projects/sp-364t.html" data-k="home"><div class="ph"><img src="img/p/sp-364t/card.jpg" alt="SP 364T — аксонометрія" loading="lazy"></div><h3>SP 364T</h3><p>Квартира · ЖК «Світло Парк», Київ · 36,4 м²</p></a><a href="projects/jp-729vl.html" data-k="home"><div class="ph"><img src="img/p/jp-729vl/card.jpg" alt="JP 729VL — аксонометрія" loading="lazy"></div><h3>JP 729VL</h3><p>Квартира · Київ · 72,9 м²</p></a><a href="projects/wl-693y.html" data-k="home"><div class="ph"><img src="img/p/wl-693y/card.jpg" alt="WL 693Y — аксонометрія" loading="lazy"></div><h3>WL 693Y</h3><p>Квартира · ЖК White Lines, Київ · 69,3 м²</p></a><a href="projects/ok-740l.html" data-k="home"><div class="ph"><img src="img/p/ok-740l/card.jpg" alt="OK 740L — аксонометрія" loading="lazy"></div><h3>OK 740L</h3><p>Квартира · ЖК «Окленд», Київ · 74 м²</p></a><a href="projects/ok-443d.html" data-k="home"><div class="ph"><img src="img/p/ok-443d/card.jpg" alt="OK 443D — аксонометрія" loading="lazy"></div><h3>OK 443D</h3><p>Квартира · ЖК «Окленд», Київ · 44,3 м²</p></a><a href="projects/dr-438m.html" data-k="home"><div class="ph"><img src="img/p/dr-438m/card.jpg" alt="DR 438M — аксонометрія" loading="lazy"></div><h3>DR 438M</h3><p>Квартира · ЖК Діброва Парк, Київ · 43,8 м²</p></a><a href="projects/sb-638n.html" data-k="home"><div class="ph"><img src="img/p/sb-638n/card.jpg" alt="SB 638N — аксонометрія" loading="lazy"></div><h3>SB 638N</h3><p>Квартира · ЖК Святобор, Київ · 63,8 м²</p></a><a href="projects/r-728a.html" data-k="home"><div class="ph"><img src="img/p/r-728a/card.jpg" alt="R 728A — аксонометрія" loading="lazy"></div><h3>R 728A</h3><p>Квартира · ЖК «Республіка», Київ · 72,8 м²</p></a><a href="projects/b-547v.html" data-k="home"><div class="ph"><img src="img/p/b-547v/card.jpg" alt="B 547V — аксонометрія" loading="lazy"></div><h3>B 547V</h3><p>Квартира · м. Буча · 54,8 м²</p></a><a href="projects/r-980bg.html" data-k="home"><div class="ph"><img src="img/p/r-980bg/card.jpg" alt="R 980BG — аксонометрія" loading="lazy"></div><h3>R 980BG</h3><p>Квартира · ЖК «Республіка», Київ · 95,6 м²</p></a><a href="projects/db-723as.html" data-k="home"><div class="ph"><img src="img/p/db-723as/card.jpg" alt="DB 723AS — аксонометрія" loading="lazy"></div><h3>DB 723AS</h3><p>Квартира · ЖК «Діброва Парк», Київ · 72,3 м²</p></a><a href="projects/tr-624k.html" data-k="home"><div class="ph"><img src="img/p/tr-624k/card.jpg" alt="TR 624K — аксонометрія" loading="lazy"></div><h3>TR 624K</h3><p>Квартира · ЖК «Трініті», Київ · 60,8 м²</p></a><a href="projects/a562v.html" data-k="home"><div class="ph"><img src="img/p/a562v/card.jpg" alt="A562V — аксонометрія" loading="lazy"></div><h3>A562V</h3><p>Квартира · ЖК «Авіатор», Гостомель · 45,7 м²</p></a><a href="projects/ca-467s.html" data-k="home"><div class="ph"><img src="img/p/ca-467s/card.jpg" alt="CA 467S — аксонометрія" loading="lazy"></div><h3>CA 467S</h3><p>Квартира · ЖК «CRYSTAL AVENUE», Київ · 45,7 м²</p></a></div>
+  </div>
+</section>
+<script>
+{const b=[...document.querySelectorAll('.flt button')],c=[...document.querySelectorAll('.pgrid a')];
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.classList.toggle('on',y===x));c.forEach(a=>a.classList.toggle('hide',x.dataset.f!=='all'&&a.dataset.k!==x.dataset.f))});}
+</script>
+<section id="contact">
+  <div class="wrap g">
+    <div><span class="k">Контакти</span><h2>Розкажіть про свій простір</h2><p>Напишіть або подзвоніть. Я відповідаю особисто, найшвидше в Telegram.</p></div>
+    <div class="ways"><a class="btn" href="https://t.me/gannashykht">Telegram @gannashykht</a><a class="btn line" href="https://www.instagram.com/conna.space">Instagram @conna.space</a><a class="btn line" href="viber://chat?number=%2B380674589925">Viber</a><a class="btn line" href="https://wa.me/380674589925">WhatsApp</a><a class="btn line" href="mailto:connasupervision@gmail.com">connasupervision@gmail.com</a><a class="btn line" href="tel:+380674589925">+380 67 458 99 25</a></div>
+  </div>
+  <footer><div class="wrap"><span>© 2026 CONNA.SPACE · ФОП Шихт Ганна Валеріївна</span><span><a href="https://t.me/conna_supervision_bot">CONNA SUPERVISION™</a> · <a href="#top">Нагору ↑</a></span></div></footer>
+</section>
+</body>
+</html>
