@@ -42,6 +42,18 @@
 .mos img{width:100%;height:100%;object-fit:cover;border-radius:2px;aspect-ratio:4/5}
 .mos .bg{grid-row:span 2;aspect-ratio:auto}
 @media(max-width:760px){.mos{grid-template-columns:1fr 1fr}.mos .bg{grid-row:auto;grid-column:1/-1;aspect-ratio:4/5}}
+.ph-mos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.ph-mos figure{margin:0;cursor:zoom-in;overflow:hidden;border-radius:2px}
+.ph-mos img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;display:block;transition:.4s}
+.ph-mos figure:hover img{transform:scale(1.03)}
+.ph-mos .bg{grid-column:span 2;grid-row:span 2}
+@media(max-width:800px){.ph-mos{grid-template-columns:1fr 1fr}}
+.pj-hero .duo{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:14px}
+.pj-hero .duo figure{margin:0;border-radius:2px;overflow:hidden;cursor:zoom-in}
+.pj-hero .duo .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;display:block}
+.pj-hero .duo .ax{background:#fff;display:flex;align-items:center;justify-content:center;padding:clamp(10px,2vw,30px)}
+.pj-hero .duo .ax img{max-width:100%;height:auto}
+@media(max-width:760px){.pj-hero .duo{grid-template-columns:1fr}}
 .press{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin-top:clamp(56px,7vw,90px);padding:clamp(26px,3.4vw,40px);background:var(--dark);color:#EDEBE6;border-radius:2px}
 .press .k{color:#C9B48F;margin-bottom:12px}.press h3{font-size:clamp(24px,2.6vw,32px);font-weight:300;max-width:30ch}.press p{color:#B3AEA6;font-size:16px;margin:12px 0 0}
 .press .btn{background:#EDEBE6;color:var(--ink)}
@@ -63,7 +75,7 @@
     <span class="k"><a href="../projects.html" style="text-decoration:none">Проєкти</a></span>
     <h1>HAY KIT CAFE</h1>
     <div class="meta"><span>Кафе з китайською кухнею</span><span>Київ, центр міста</span><span>170 м²</span><span>реалізовано</span><span>The Village Україна, 2026</span></div>
-    <div class="big"><img data-full="../img/hkc/02.jpg" src="../img/hkc/02.jpg" alt="Аксонометрія кафе HAY KIT CAFE" width="1210" height="770"></div>
+    <div class="duo"><figure class="ph" data-full="../img/p/hay-kit-cafe/photo/hall.jpg"><img src="../img/p/hay-kit-cafe/photo/hall.jpg" alt="HAY KIT CAFE — зала з конусними лампами" width="1200" height="1500" style="object-position:50% 50%"></figure><figure class="ax" data-full="../img/hkc/02.jpg"><img src="../img/hkc/02.jpg" alt="Аксонометрія кафе HAY KIT CAFE" width="1210" height="770"></figure></div>
   </div>
 </section>
 
@@ -123,13 +135,7 @@
   <div class="wrap">
     <span class="k">Реалізація</span>
     <h2>Фото з об'єкта після завершення робіт</h2>
-    <div class="mos">
-      <img data-full="../img/cafe-night.jpg" class="bg" src="../img/cafe-night.jpg" alt="Вітрина кафе ввечері" width="860" height="1862" loading="lazy" style="object-position:50% 45%">
-      <img data-full="../img/cafe-mirror.jpg" src="../img/cafe-mirror.jpg" alt="Санвузол з фактурною стіною і дзеркалом з підсвіткою" width="860" height="1861" loading="lazy" style="object-position:50% 45%">
-      <img data-full="../img/cafe-facade.jpg" src="../img/cafe-facade.jpg" alt="Вхід у кафе з теракотовим порталом" width="860" height="1862" loading="lazy" style="object-position:50% 35%">
-      <img data-full="../img/cafe-table.jpg" src="../img/cafe-table.jpg" alt="Круглий столик під конусною лампою" width="860" height="1862" loading="lazy" style="object-position:50% 55%">
-      <img data-full="../img/cafe-lanterns.jpg" src="../img/cafe-lanterns.jpg" alt="Низька зона з паперовими ліхтарями" width="860" height="1862" loading="lazy" style="object-position:50% 45%">
-    </div>
+    <div class="ph-mos"><figure class=bg data-full="../img/p/hay-kit-cafe/photo/hall.jpg"><img src="../img/p/hay-kit-cafe/photo/hall.jpg" alt="HAY KIT CAFE — Зала з конусними лампами і шоу-кухнею за склом" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/facade.jpg"><img src="../img/p/hay-kit-cafe/photo/facade.jpg" alt="HAY KIT CAFE — Вхід у кафе з теракотовим порталом" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/night.jpg"><img src="../img/p/hay-kit-cafe/photo/night.jpg" alt="HAY KIT CAFE — Вітрина кафе ввечері" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/table.jpg"><img src="../img/p/hay-kit-cafe/photo/table.jpg" alt="HAY KIT CAFE — Круглий столик під конусною лампою" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/window.jpg"><img src="../img/p/hay-kit-cafe/photo/window.jpg" alt="HAY KIT CAFE — Місце біля вікна" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/kitchen.jpg"><img src="../img/p/hay-kit-cafe/photo/kitchen.jpg" alt="HAY KIT CAFE — Шоу-кухня і вітрина з десертами" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/vitrine.jpg"><img src="../img/p/hay-kit-cafe/photo/vitrine.jpg" alt="HAY KIT CAFE — Скляна перегородка шоу-кухні" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/entry.jpg"><img src="../img/p/hay-kit-cafe/photo/entry.jpg" alt="HAY KIT CAFE — Вхідна зона" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/console.jpg"><img src="../img/p/hay-kit-cafe/photo/console.jpg" alt="HAY KIT CAFE — Консоль з круглими дзеркалами" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/win2.jpg"><img src="../img/p/hay-kit-cafe/photo/win2.jpg" alt="HAY KIT CAFE — Лава біля вікна у вхідній зоні" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/tatami.jpg"><img src="../img/p/hay-kit-cafe/photo/tatami.jpg" alt="HAY KIT CAFE — Зала з татамі і паперовими ліхтарями" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/low.jpg"><img src="../img/p/hay-kit-cafe/photo/low.jpg" alt="HAY KIT CAFE — Низька зона з полицями для чайників" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/screen.jpg"><img src="../img/p/hay-kit-cafe/photo/screen.jpg" alt="HAY KIT CAFE — Перегородка з рисовим папером" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/display.jpg"><img src="../img/p/hay-kit-cafe/photo/display.jpg" alt="HAY KIT CAFE — Вітрина з чайним посудом" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/booth.jpg"><img src="../img/p/hay-kit-cafe/photo/booth.jpg" alt="HAY KIT CAFE — VIP-зона з каліграфією" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/cloud.jpg"><img src="../img/p/hay-kit-cafe/photo/cloud.jpg" alt="HAY KIT CAFE — Зала з лампою-хмарою" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/glass.jpg"><img src="../img/p/hay-kit-cafe/photo/glass.jpg" alt="HAY KIT CAFE — Скляна інсталяція на стіні" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/wc1.jpg"><img src="../img/p/hay-kit-cafe/photo/wc1.jpg" alt="HAY KIT CAFE — Санвузол з фактурною стіною і дзеркалом з підсвіткою" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/wc2.jpg"><img src="../img/p/hay-kit-cafe/photo/wc2.jpg" alt="HAY KIT CAFE — Умивальник у санвузлі" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/cat.jpg"><img src="../img/p/hay-kit-cafe/photo/cat.jpg" alt="HAY KIT CAFE — Котяча зона" width="1200" height="1500" loading="lazy"></figure><figure data-full="../img/p/hay-kit-cafe/photo/dessert.jpg"><img src="../img/p/hay-kit-cafe/photo/dessert.jpg" alt="HAY KIT CAFE — Десерт і кава" width="1200" height="1500" loading="lazy"></figure></div>
     <div class="press">
       <div><span class="k">Публікація</span><h3>The Village Україна включив HAY KIT CAFE до добірки нових закладів Києва</h3><p>«Gochu від Pink Freud та котокафе: 9 закладів, які відкрили в Києві в жовтні», листопад 2026</p></div>
       <a class="btn" href="https://www.village.com.ua/village/food/food-guide/378627-gochu-vid-pink-freud-ta-kotokafe-9-zakladiv-yaki-vidkrili-v-kievi-v-zhovtni" target="_blank" rel="noopener">Читати статтю ↗</a>
