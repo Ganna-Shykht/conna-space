@@ -71,5 +71,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-betw
 footer a{text-decoration:none}footer a:hover{color:#EDEBE6}
 @media(max-width:760px){#contact .g{grid-template-columns:1fr}.ways{justify-content:flex-start}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-.tmi{font-size:.7em;font-weight:500;letter-spacing:.03em;vertical-align:.6em;line-height:0;margin-left:.12em}
-.tmw{font-size:max(.32em,13px);font-weight:500;letter-spacing:.04em;vertical-align:top;line-height:1;margin-left:.1em;position:relative;top:.1em}
+.tmi{font-size:.62em;font-weight:500;letter-spacing:.03em;vertical-align:.6em;line-height:0;margin-left:.12em}
+.tmw{font-size:max(.25em,12px);font-weight:500;letter-spacing:.04em;vertical-align:top;line-height:1;margin-left:.1em;position:relative;top:.1em}
